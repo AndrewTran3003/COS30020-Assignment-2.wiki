@@ -1,4 +1,8 @@
+Welcome to my shopping cart application
+
 Instruction:
+
+It is recommended to use XAMPP to run this application. Running this application on servers such as Mercury may cause some components to stop working
 
 
 Starting from the home screen, user will be given 3 options: sign in as administrator, sign in as user and register for new user
